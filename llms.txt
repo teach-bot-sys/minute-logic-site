@@ -1,0 +1,61 @@
+# Minute Logic
+
+> Minute Logic: Sudoku Coach is a free logic puzzle game for iOS and Android by Kaira Labs. It teaches players to see the next provable move instead of guessing across three grid types — Sudoku, Binary (Takuzu / Binairo) and Nonogram (Picross / Griddlers). Every mistake is explained in one line. No account, no lives, and full gameplay works offline.
+
+Site: https://teach-bot-sys.github.io/minute-logic-site/
+Privacy Policy: https://teach-bot-sys.github.io/minute-logic-site/privacy.html
+Support: https://teach-bot-sys.github.io/minute-logic-site/support.html
+Publisher: Kaira Labs
+Contact: korkmazfatih.dev@gmail.com
+Android package: com.kairalabs.minutelogic
+iOS bundle: com.kairalabs.MinuteLogic
+Platforms: iOS, Android (preparing for store release)
+Price: Free, contains ads (with ad-free Daily and Journey modes)
+Account required: No
+Offline: Full gameplay works offline
+App language: English
+
+## Four modes
+
+1. **Today (Daily Minute & Daily Trap):** Three single-move puzzles each day (one Sudoku, one Binary, one Nonogram) followed by a Daily Trap — a candidate digit that breaks no immediate rule yet forces a contradiction down the chain. Missed days allow playing Yesterday's minute from the Done screen. Results share as spoiler-free 1080x1080 square or 1080x1920 story images.
+2. **Journey:** 15 solving techniques in learning order (8 Sudoku, 4 Binary, 3 Nonogram), five short practice boards per technique, and a five-segment mastery meter.
+3. **Flow:** Quick single-move puzzles in an endless feed across three adaptive difficulty levels. Plays offline.
+4. **Focus:** Full Sudoku, Binary and Nonogram grids in Easy, Medium and Hard with no clock, no lives, unlimited undo, Notes, Auto-check and Explain (which names the technique and outlines the proof cells).
+
+## 15 solving techniques (Journey order)
+
+1. Last cell (Sudoku)
+2. Pair (Binary)
+3. Exact fit (Nonogram)
+4. Hidden single in a box (Sudoku)
+5. Sandwich (Binary)
+6. Overlap (Nonogram)
+7. Hidden single in a line (Sudoku)
+8. Full count (Binary)
+9. Only option (Sudoku)
+10. Look-ahead (Binary)
+11. Fit around marks (Nonogram)
+12. Pointing pair (Sudoku)
+13. Box-line claim (Sudoku)
+14. Naked pair (Sudoku)
+15. Hidden pair (Sudoku)
+
+## 23 stamps & 5 board themes
+
+- **23 stamps:** Earned from play recorded on the device (Today: 7, Journey: 5, Flow: 4, Focus: 3, Hidden: 4). Milestone stamps open a stamp sheet; daily stamps can be placed on the spoiler-free share card.
+- **5 board themes:** Ink (standard, always free), Newsprint, Graph pad, Blueprint and Night dial. Players can optionally watch a short video ad in Settings to use another board theme until midnight, or watch on three different days to keep it permanently.
+
+## Advertising & privacy
+
+- **No ads:** Daily Minute, Daily Trap, Yesterday's minute and Journey never show ads.
+- **Ads:** Flow and Focus show ads via Google AdMob (plus optional rewarded videos for board themes).
+- **No account or personal profile:** Progress, streaks, stamps, unlocked board themes and settings stay on the device (Android SharedPreferences / iOS UserDefaults).
+- **Consent controls:** iOS App Tracking Transparency (ATT) and Google User Messaging Platform (UMP) privacy choices are available in Settings > Ad privacy choices where required.
+- **Remote ad switch:** Periodic fetch of `https://teach-bot-sys.github.io/ads-config.json` with no personal data sent.
+
+## Pages
+
+- [Overview](https://teach-bot-sys.github.io/minute-logic-site/): game overview, interactive 3-grid demo, modes, 15 techniques, stamps, board themes, FAQ
+- [Privacy Policy](https://teach-bot-sys.github.io/minute-logic-site/privacy.html): full privacy policy and Google Play / Apple App Store disclosure summary
+- [Support](https://teach-bot-sys.github.io/minute-logic-site/support.html): contact email and troubleshooting answers
+- [Full LLM reference](https://teach-bot-sys.github.io/minute-logic-site/llms-full.txt): complete catalog of techniques, stamps, themes, store listing summary and full privacy policy

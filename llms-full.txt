@@ -1,0 +1,156 @@
+# Minute Logic: Sudoku Coach — Full Reference
+
+> Minute Logic teaches you to see the next move instead of guessing it. Three grid types — Sudoku, Binary (Takuzu / Binairo) and Nonogram (Picross / Griddlers) — across four modes (Today, Journey, Flow, Focus), with one-line mistake explanations, 15 solving techniques, 23 stamps and 5 board themes. Free on iOS and Android, no account required, works offline.
+
+## Metadata
+
+- Official site: https://teach-bot-sys.github.io/minute-logic-site/
+- Privacy policy: https://teach-bot-sys.github.io/minute-logic-site/privacy.html
+- Support: https://teach-bot-sys.github.io/minute-logic-site/support.html
+- Publisher: Kaira Labs
+- Support email: korkmazfatih.dev@gmail.com
+- Android applicationId: com.kairalabs.minutelogic
+- iOS bundle prefix / name: com.kairalabs / MinuteLogic
+- App Store listing title (draft): Minute Logic: Sudoku Coach
+- App Store subtitle (draft): Daily logic you can learn
+- Google Play short description (draft): Sudoku, binary and nonogram, one move at a time. Every mistake explained.
+- Platforms: iOS 16+ and Android (minSdk 26 / Android 8.0+)
+- Price: Free, contains ads
+- Account required: No
+- Offline support: Full puzzle gameplay works offline
+- Language: English
+- Last updated: 2026-12-14
+
+## Modes in detail
+
+### Today (Daily Minute, Daily Trap & Yesterday's minute)
+- **Daily Minute:** Three single-move puzzles each day — one Sudoku, one Binary (filled disc ● and outlined ring ○), one Nonogram (filled squares and × marks). Each move has one provable cell. Solving it highlights the proof cells and cascades into the next clue. A wrong tap shakes the cell, outlines the clashing cell, and gives one plain sentence explaining what is in the way.
+- **Daily Trap:** Follows the three daily moves. Presents a candidate digit on a Sudoku board that breaks no immediate rule, yet cannot be right. You follow the chain of forced digits until a cell has no candidate left.
+- **Yesterday's minute:** If you missed yesterday's Daily Minute, you can play it from the Done screen after today's minute. Kept separate from the streak and completely ad-free.
+- **Spoiler-free sharing:** "Share result" renders a 1080x1080 square or 1080x1920 story image matching the app's light or dark theme, showing ticks, accuracy and optionally a stamp earned that day — never the puzzle board. Plain text sharing ("Copy text") is also available.
+
+### Journey
+- 15 solving techniques ordered so Sudoku, Binary and Nonogram mix naturally from easiest to hardest.
+- Five short practice boards for every technique.
+- Five-segment mastery meter tracks learned techniques vs techniques needing practice.
+- Completely ad-free.
+
+### Flow
+- Single-move puzzles in an endless swipe-up feed.
+- Adapts across three difficulty levels as streaks grow.
+- Plays offline; shows ads between puzzles (respecting ad cooldowns, including a 4-minute pause after watching an optional rewarded theme video).
+
+### Focus
+- Full Sudoku, Binary and Nonogram grids in Easy, Medium and Hard.
+- No clock, no lives, unlimited undo.
+- Tools: Notes, Auto-check, Clear, and Explain (placed at the far end of the toolbar away from digit keys to avoid accidental hint taps; explains the active technique and outlines the proof cells).
+
+## Complete list of 15 techniques (Journey order)
+
+| # | ID | Name | Grid | Rule |
+|---|---|---|---|---|
+| 1 | lastCell | Last cell | Sudoku | A row, column or box with one gap left. |
+| 2 | pair | Pair | Binary | Two alike side by side: both ends are the other symbol. |
+| 3 | fullLine | Exact fit | Nonogram | A clue that exactly fills its line has one placement. |
+| 4 | hiddenBox | Hidden single in a box | Sudoku | A digit with only one place left inside a box. |
+| 5 | sandwich | Sandwich | Binary | A gap between two alike is the other symbol. |
+| 6 | overlap | Overlap | Nonogram | Cells a block covers wherever it slides must be filled. |
+| 7 | hiddenLine | Hidden single in a line | Sudoku | A digit with only one place left in a row or column. |
+| 8 | count | Full count | Binary | A line with its full share of one symbol: the rest are the other. |
+| 9 | nakedSingle | Only option | Sudoku | A cell that sees every digit but one. |
+| 10 | lineLogic | Look-ahead | Binary | Try a symbol here and the line can't be finished. |
+| 11 | pLineLogic | Fit around marks | Nonogram | Marks already in a line shrink where its blocks can go. |
+| 12 | pointing | Pointing pair | Sudoku | A digit locked to one line inside a box clears that line elsewhere. |
+| 13 | claiming | Box-line claim | Sudoku | A digit locked to one box inside a line clears that box elsewhere. |
+| 14 | nakedPair | Naked pair | Sudoku | Two cells sharing the same two options use up both digits. |
+| 15 | hiddenPair | Hidden pair | Sudoku | Two digits that fit only the same two cells own those cells. |
+
+## Complete list of 23 stamps
+
+### Today (7)
+- **First minute** (`first-minute`): Finish your first Daily Minute.
+- **Clean minute** (`clean-minute`): Finish a Daily Minute with no wrong tries and no hints.
+- **Three days** (`streak-3`): Keep a 3-day streak.
+- **A full week** (`streak-7`): Keep a 7-day streak.
+- **Thirty days** (`streak-30`): Keep a 30-day streak. *(opens milestone sheet)*
+- **Hundred days** (`streak-100`): Keep a 100-day streak. *(opens milestone sheet)*
+- **Trap reader** (`trap-reader`): Find the trap on your first try, 10 times.
+
+### Journey (5)
+- **First learned** (`first-steady`): Learn your first technique on the Journey.
+- **Sudoku route** (`route-sudoku`): Learn all 8 Sudoku techniques.
+- **Binary route** (`route-binary`): Learn all 4 Binary techniques.
+- **Nonogram route** (`route-nonogram`): Learn all 3 Nonogram techniques.
+- **Whole journey** (`whole-journey`): Learn all 15 techniques. *(opens milestone sheet)*
+
+### Flow (4)
+- **Level two** (`flow-2`): Reach level 2 in Flow.
+- **Level three** (`flow-3`): Reach level 3 in Flow. *(opens milestone sheet)*
+- **Ten in a row** (`flow-run-10`): Solve 10 Flow puzzles in a row with no wrong tries.
+- **A hundred moves** (`flow-100`): Solve 100 Flow puzzles.
+
+### Focus (3)
+- **First full puzzle** (`focus-first`): Finish a puzzle in Focus.
+- **Hard, all three** (`focus-tough`): Finish a Hard puzzle in Sudoku, Binary and Nonogram. *(opens milestone sheet)*
+- **Twenty-five** (`focus-25`): Finish 25 Focus puzzles.
+
+### Hidden (4 — names reveal once earned)
+- **Full day** (`full-day`): Play the Daily Minute, a Flow puzzle and a Focus puzzle on the same day.
+- **Welcome back** (`welcome-back`): Finish a Daily Minute after a week or more away.
+- **Clean week** (`clean-week`): A clean Daily Minute seven days in a row.
+- **On your own** (`on-your-own`): Finish a Hard Focus puzzle without Explain.
+
+## Five board themes
+
+Only the board paper, grid lines, digit ink and pointer color change; the rest of the app keeps its standard light/dark chrome.
+
+- **Ink** (`ink`): The standard board. Always free.
+- **Newsprint** (`newsprint`): Warm paper, like a puzzle page.
+- **Graph pad** (`graph`): Green squared paper.
+- **Blueprint** (`blueprint`): White lines on drafting blue.
+- **Night dial** (`night`): Glowing digits on black.
+
+Optional rewarded video unlock rule: watching a short video in Settings > Board theme opens the chosen theme until midnight (up to 3 videos per day). Watching on 3 different days unlocks that theme permanently. When no ad is ready, the theme is offered free for that day without counting toward the 3-day total.
+
+## Full Privacy Policy
+
+Last updated: 14 December 2026
+
+Minute Logic ("the app") is a logic puzzle game made by Kaira Labs ("we"). This policy explains what happens to information when you use the app on Android or iOS.
+
+### The short version
+- You don't need an account. We never ask for your name, email or phone number.
+- Your puzzles, progress, streaks and settings stay on your device.
+- The app shows ads in Flow and Focus, and a video ad only when you ask for one to unlock a board theme. These ads come from Google AdMob, and Google collects some device data to show and measure them. Today's puzzles, the Daily Trap, Yesterday's minute and Journey have no ads.
+- On iOS you choose whether apps may track you (App Tracking Transparency). Where the law requires it, you also choose how ads use your data in a consent form shown before any ad loads.
+
+### Information stored on your device
+The app saves your progress (solved puzzles, Journey techniques, streaks, stamps), the board themes you unlocked and the days you watched a video for them, and your settings (sound, haptics, appearance, board theme) in the app's own storage on your device. We don't receive this data. On Android it may be included in your device's own backup to your Google account if you have backup turned on; that backup is handled by Google under your Google account settings. Deleting the app deletes this data from your device.
+
+### Advertising
+The app uses the Google Mobile Ads SDK and Google's User Messaging Platform. When an ad slot opens, Google may collect:
+- your device's IP address, which can be used to estimate a general location;
+- device and advertising identifiers (the Android advertising ID and app set ID, or on iOS the advertising identifier only if you allow tracking);
+- interactions with ads and the app, such as app launches, taps and video views;
+- diagnostic data such as crash logs and SDK performance.
+
+Google uses this data for advertising, analytics and fraud prevention (https://policies.google.com/technologies/partner-sites).
+
+Your choices:
+- iOS: refuse tracking when asked, or later in Settings > Privacy & Security > Tracking.
+- Android: reset or delete your advertising ID in device settings.
+- EEA, UK, Switzerland and applicable regions: open Settings > Ad privacy choices inside the app at any time.
+
+We do not sell your personal information. We receive only aggregated ad reports from Google, which don't identify you.
+
+### Video ads for board themes
+In Settings > Board theme you can watch a short video ad to use a board theme for the rest of the day. Watching on three different days keeps the theme. This is optional: nothing in the game needs it, and the standard board is always free. The video comes from Google AdMob like the other ads, so the data listed under Advertising applies while it plays. The app only records, on your device, that you finished the video.
+
+### Remote ad settings
+Once in a while the app downloads a small settings file from GitHub Pages (`https://teach-bot-sys.github.io/ads-config.json`) that tells it whether ads are on and how often they may appear. The request sends no personal data, but like any web request it reveals your IP address to GitHub.
+
+### Children
+Minute Logic is not directed at children under 13, and we do not knowingly collect personal information from them.
+
+### Contact
+Kaira Labs — korkmazfatih.dev@gmail.com

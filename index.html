@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Minute Logic: Sudoku Coach — Daily logic you can learn</title>
+  <meta name="description" content="Minute Logic teaches you to see the next move instead of guessing it. Three moves a day across Sudoku, Binary and Nonogram, then a trap. 15 solving techniques, offline play, no account." />
+  <meta name="author" content="Kaira Labs" />
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0F1012" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://teach-bot-sys.github.io/minute-logic-site/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="icon-512.png" />
+  <link rel="alternate" type="text/markdown" href="llms.txt" title="LLM summary" />
+  <link rel="alternate" type="text/markdown" href="llms-full.txt" title="Full LLM documentation" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Minute Logic" />
+  <meta property="og:title" content="Minute Logic: Sudoku Coach — Daily logic you can learn" />
+  <meta property="og:description" content="Three moves a day across Sudoku, Binary and Nonogram, then a trap. Every mistake explained in one line. No account, no lives, works offline." />
+  <meta property="og:url" content="https://teach-bot-sys.github.io/minute-logic-site/" />
+  <meta property="og:image" content="https://teach-bot-sys.github.io/minute-logic-site/og.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Minute Logic: Sudoku Coach — Daily logic you can learn" />
+  <meta name="twitter:description" content="Sudoku, Binary and Nonogram, one move at a time. Every mistake explained." />
+  <meta name="twitter:image" content="https://teach-bot-sys.github.io/minute-logic-site/og.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Minute Logic",
+    "alternateName": "Minute Logic: Sudoku Coach",
+    "applicationCategory": "GameApplication",
+    "applicationSubCategory": "Logic Puzzle",
+    "operatingSystem": "iOS, Android",
+    "softwareVersion": "0.1.0",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "description": "Minute Logic teaches you to see the next move instead of guessing it. Every day brings three moves — one Sudoku, one Binary and one Nonogram — plus a Daily Trap, a 15-technique Journey, an offline Flow feed and full Focus puzzles.",
+    "url": "https://teach-bot-sys.github.io/minute-logic-site/",
+    "image": "https://teach-bot-sys.github.io/minute-logic-site/og.png",
+    "screenshot": [
+      "https://teach-bot-sys.github.io/minute-logic-site/assets/screens/today-cascade.png",
+      "https://teach-bot-sys.github.io/minute-logic-site/assets/screens/daily-trap.png",
+      "https://teach-bot-sys.github.io/minute-logic-site/assets/screens/journey.png",
+      "https://teach-bot-sys.github.io/minute-logic-site/assets/screens/flow-light.png",
+      "https://teach-bot-sys.github.io/minute-logic-site/assets/screens/focus-explain.png"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Kaira Labs",
+      "email": "mailto:korkmazfatih.dev@gmail.com",
+      "url": "https://teach-bot-sys.github.io/minute-logic-site/"
+    },
+    "featureList": [
+      "Daily Minute: three single-move puzzles (Sudoku, Binary, Nonogram) and one Daily Trap",
+      "Yesterday's minute replay when you miss a day",
+      "Journey: 15 solving techniques in order with five practice boards each",
+      "Flow: endless single-move puzzles that work offline",
+      "Focus: full Sudoku, Binary and Nonogram boards in Easy, Medium and Hard with unlimited undo, notes, auto-check and Explain",
+      "23 stamps and spoiler-free square or story image sharing",
+      "Five board themes including Ink, Newsprint, Graph pad, Blueprint and Night dial",
+      "No account required; progress stays on device"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What puzzle types are inside Minute Logic?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Minute Logic includes three grid types: Sudoku (numbers 1 to 6 or 1 to 9), Binary — also known as Takuzu or Binairo, using filled discs and outlined rings — and Nonogram, also known as Picross or Griddlers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the Daily Trap?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After the three moves of the Daily Minute, the Daily Trap shows a digit placed on a Sudoku board that breaks no immediate rule, yet cannot be right. You follow the chain of forced moves it creates until a cell has no valid digit left."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Minute Logic work offline?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Daily Minute puzzles, Yesterday's minute, Journey, Flow and Focus are bundled on the device and play offline. An internet connection is only used for ads in Flow and Focus, optional rewarded theme videos, and periodic ad settings checks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where do ads appear, and where are there no ads?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Daily Minute, the Daily Trap, Yesterday's minute and Journey never show ads. Ads appear only in Flow and Focus, plus an optional rewarded video in Settings if you choose to unlock a board theme for the day."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need an account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. There is no account, login or profile. Your solved puzzles, technique mastery, streaks, stamps, unlocked board themes and settings stay on your device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do board themes work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ink is the standard board and is always free. Newsprint, Graph pad, Blueprint and Night dial can be unlocked until midnight by watching a short optional video in Settings. Watching on three different days unlocks a theme permanently."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does sharing my Daily Minute result spoil the puzzle?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Share result generates a clean 1080x1080 square or 1080x1920 story image showing your ticks, accuracy and optional stamp earned that day, without showing the puzzle board."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I delete my data or change ad privacy choices?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Because progress is stored locally on your phone, uninstalling the app removes it (or clear app storage in Android settings). In regions where consent applies such as the EEA, UK and Switzerland, open Settings > Ad privacy choices inside the app."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <img class="brand-mark mark-light" src="assets/mark-light.svg" alt="" width="28" height="28" />
+        <img class="brand-mark mark-dark" src="assets/mark-dark.svg" alt="" width="28" height="28" />
+        <span>Minute Logic</span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#how-it-works">How it works</a>
+          <a href="#techniques">Techniques</a>
+          <a href="#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Sudoku · Binary · Nonogram</p>
+          <h1>Daily logic you can learn.</h1>
+          <p class="lead">
+            Minute Logic teaches you to see the next move instead of guessing it. Every day brings three moves — one from a Sudoku, a Binary and a Nonogram grid — then a trap. Tap a cell you can prove and see why it works. Tap a wrong one and get one line on what is in the way.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#try-move">Try one move</a>
+            <a class="btn btn-secondary" href="privacy.html">Privacy &amp; ad rules</a>
+          </div>
+
+          <div class="store-note" aria-label="Store availability">
+            <div>
+              <div class="store-item-label">App Store (iOS)</div>
+              <div class="store-item-value">Minute Logic: Sudoku Coach</div>
+              <div class="store-item-sub">Preparing for release · iOS 16+ · No account</div>
+            </div>
+            <div>
+              <div class="store-item-label">Google Play (Android)</div>
+              <div class="store-item-value">Minute Logic: Sudoku Coach</div>
+              <div class="store-item-sub">Preparing for release · com.kairalabs.minutelogic</div>
+            </div>
+          </div>
+
+          <ul class="spec-strip">
+            <li>Free to play</li>
+            <li>No account</li>
+            <li>No lives or timers</li>
+            <li>Works offline</li>
+          </ul>
+        </div>
+
+        <aside id="try-move" class="instrument-panel" aria-label="Interactive puzzle preview">
+          <div class="instrument-head">
+            <div class="dial-wrap">
+              <svg class="dial-svg" viewBox="0 0 80 80" aria-hidden="true">
+                <g transform="translate(40,40)">
+                  <!-- 60-tick dial in three 20-tick arcs -->
+                  <circle r="34" fill="none" stroke="var(--line)" stroke-width="2" />
+                  <path d="M 0 -34 A 34 34 0 0 1 29.44 17" fill="none" stroke="var(--acc)" stroke-width="4" stroke-dasharray="1.8 1.76" />
+                  <path d="M 29.44 17 A 34 34 0 0 1 -29.44 17" fill="none" stroke="var(--line2)" stroke-width="3" stroke-dasharray="1.8 1.76" opacity="0.35" />
+                  <path d="M -29.44 17 A 34 34 0 0 1 0 -34" fill="none" stroke="var(--line2)" stroke-width="3" stroke-dasharray="1.8 1.76" opacity="0.35" />
+                  <line x1="0" y1="0" x2="21" y2="12" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="square" />
+                  <circle r="3" fill="var(--ink)" />
+                </g>
+              </svg>
+              <div>
+                <div class="dial-time">1:00</div>
+                <div class="dial-caption">Try one live move</div>
+              </div>
+            </div>
+
+            <div class="segmented" role="tablist" aria-label="Choose grid type">
+              <button type="button" role="tab" data-demo-mode="sudoku" aria-selected="true">Sudoku</button>
+              <button type="button" role="tab" data-demo-mode="binary" aria-selected="false">Binary</button>
+              <button type="button" role="tab" data-demo-mode="nonogram" aria-selected="false">Nonogram</button>
+            </div>
+          </div>
+
+          <div class="demo-prompt-row">
+            <p id="demo-prompt" class="demo-prompt">Find where 4 goes in box 1.</p>
+            <button id="demo-reset" class="demo-reset" type="button">Reset</button>
+          </div>
+
+          <div id="board-stage" class="board-stage">
+            <div id="demo-grid" class="puzzle-grid grid-6 sudoku" role="group" aria-label="Interactive puzzle board"></div>
+            <p id="demo-feedback" class="demo-feedback" aria-live="polite">Tap a cell in the top-left 2×3 box to place 4.</p>
+          </div>
+
+          <div class="theme-swatches">
+            <span class="theme-swatches-label">Board paper</span>
+            <div class="swatch-row" role="group" aria-label="Board themes">
+              <button class="swatch-btn" type="button" data-board-theme="ink" aria-pressed="true"><span class="swatch-chip" style="background:#FFFFFF"></span>Ink</button>
+              <button class="swatch-btn" type="button" data-board-theme="newsprint" aria-pressed="false"><span class="swatch-chip" style="background:#F2EEE3"></span>Newsprint</button>
+              <button class="swatch-btn" type="button" data-board-theme="graph" aria-pressed="false"><span class="swatch-chip" style="background:#EEF4EC"></span>Graph pad</button>
+              <button class="swatch-btn" type="button" data-board-theme="blueprint" aria-pressed="false"><span class="swatch-chip" style="background:#1D3B66"></span>Blueprint</button>
+              <button class="swatch-btn" type="button" data-board-theme="night" aria-pressed="false"><span class="swatch-chip" style="background:#141414"></span>Night dial</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Four modes</p>
+            <h2>Built around one quiet minute, plus room to go deeper.</h2>
+          </div>
+          <p class="section-sub">Nothing on the board is decorative. Wrong taps never cost a life; they tell you what is blocking the cell.</p>
+        </div>
+
+        <div class="modes-list">
+          <article class="mode-row">
+            <div class="mode-index">01 · TODAY</div>
+            <div class="mode-copy">
+              <h3>The Daily Minute &amp; Daily Trap</h3>
+              <p>Three single-move puzzles every day — one Sudoku, one Binary (filled discs and outlined rings), and one Nonogram — followed by a trap.</p>
+              <ul class="mode-points">
+                <li>Each move has one provable cell; solving it highlights the reason and cascades forward.</li>
+                <li>The Daily Trap places a digit that breaks no rule yet forces an impossible cell down the chain.</li>
+                <li>Missed yesterday? Play Yesterday's minute straight from the Done screen, ad-free.</li>
+                <li>Share your result as a 1080×1080 square or 1080×1920 story image with zero board spoilers.</li>
+              </ul>
+            </div>
+            <div class="mode-screens">
+              <figure class="screen-frame">
+                <img src="assets/screens/today-cascade.png" alt="Minute Logic Today screen showing a solved Sudoku move and explanation cascade" width="780" height="1688" loading="lazy" />
+                <figcaption class="screen-caption">Daily move proof</figcaption>
+              </figure>
+              <figure class="screen-frame">
+                <img src="assets/screens/daily-trap.png" alt="Minute Logic Daily Trap screen highlighting a forced chain contradiction" width="780" height="1688" loading="lazy" />
+                <figcaption class="screen-caption">Daily Trap chain</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="mode-row">
+            <div class="mode-index">02 · JOURNEY</div>
+            <div class="mode-copy">
+              <h3>15 solving techniques, one after another</h3>
+              <p>A structured route mixing Sudoku, Binary and Nonogram so early steps stay approachable and harder patterns build on what you already proved.</p>
+              <ul class="mode-points">
+                <li>Five short practice boards for every technique.</li>
+                <li>Five-segment mastery meter tracks what you have learned and what needs one more look.</li>
+                <li>Completely ad-free from start to finish.</li>
+              </ul>
+            </div>
+            <div class="mode-screens single">
+              <figure class="screen-frame">
+                <img src="assets/screens/journey.png" alt="Minute Logic Journey route showing the 15 solving techniques and mastery meter" width="780" height="1688" loading="lazy" />
+                <figcaption class="screen-caption">Journey route &amp; mastery</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="mode-row">
+            <div class="mode-index">03 · FLOW</div>
+            <div class="mode-copy">
+              <h3>One move at a time, offline</h3>
+              <p>Quick single-move boards stacked in an endless feed. Swipe up for the next board whenever you have thirty seconds.</p>
+              <ul class="mode-points">
+                <li>Adapts across three difficulty levels as your streak climbs.</li>
+                <li>Works completely offline once installed.</li>
+              </ul>
+            </div>
+            <div class="mode-screens">
+              <figure class="screen-frame">
+                <img src="assets/screens/flow-light.png" alt="Minute Logic Flow puzzle in light appearance" width="780" height="1688" loading="lazy" />
+                <figcaption class="screen-caption">Flow (Light)</figcaption>
+              </figure>
+              <figure class="screen-frame">
+                <img src="assets/screens/flow-dark.png" alt="Minute Logic Flow puzzle in dark appearance" width="780" height="1688" loading="lazy" />
+                <figcaption class="screen-caption">Flow (Dark)</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="mode-row">
+            <div class="mode-index">04 · FOCUS</div>
+            <div class="mode-copy">
+              <h3>Full Sudoku, Binary and Nonogram boards</h3>
+              <p>Sit down with a complete grid in Easy, Medium or Hard. No ticking clock, no lives and unlimited undo.</p>
+              <ul class="mode-points">
+                <li>Notes, Auto-check and an Explain button tucked away from the number keys to prevent accidental taps.</li>
+                <li>When you use Explain, it names the exact technique and outlines the proof cells on your board.</li>
+              </ul>
+            </div>
+            <div class="mode-screens">
+              <figure class="screen-frame">
+                <img src="assets/screens/focus-play.png" alt="Minute Logic Focus mode playing a full Sudoku grid with notes and keypad" width="780" height="1688" loading="lazy" />
+                <figcaption class="screen-caption">Full grid play</figcaption>
+              </figure>
+              <figure class="screen-frame">
+                <img src="assets/screens/focus-explain.png" alt="Minute Logic Focus Explain bottom sheet showing why a move works" width="780" height="1688" loading="lazy" />
+                <figcaption class="screen-caption">Explain sheet</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="techniques" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>The 15 techniques</p>
+            <h2>Every pattern in the Journey, in order.</h2>
+          </div>
+          <p class="section-sub">Eight Sudoku techniques, four Binary rules and three Nonogram deductions. Each has five practice boards.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="num-col">#</th>
+                <th>Technique</th>
+                <th>Grid</th>
+                <th>What you look for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="num-col">01</td><td><strong>Last cell</strong></td><td><span class="type-tag">Sudoku</span></td><td>A row, column or box with one gap left.</td></tr>
+              <tr><td class="num-col">02</td><td><strong>Pair</strong></td><td><span class="type-tag">Binary</span></td><td>Two alike side by side: both ends are the other symbol.</td></tr>
+              <tr><td class="num-col">03</td><td><strong>Exact fit</strong></td><td><span class="type-tag">Nonogram</span></td><td>A clue that exactly fills its line has one placement.</td></tr>
+              <tr><td class="num-col">04</td><td><strong>Hidden single in a box</strong></td><td><span class="type-tag">Sudoku</span></td><td>A digit with only one place left inside a box.</td></tr>
+              <tr><td class="num-col">05</td><td><strong>Sandwich</strong></td><td><span class="type-tag">Binary</span></td><td>A gap between two alike is the other symbol.</td></tr>
+              <tr><td class="num-col">06</td><td><strong>Overlap</strong></td><td><span class="type-tag">Nonogram</span></td><td>Cells a block covers wherever it slides must be filled.</td></tr>
+              <tr><td class="num-col">07</td><td><strong>Hidden single in a line</strong></td><td><span class="type-tag">Sudoku</span></td><td>A digit with only one place left in a row or column.</td></tr>
+              <tr><td class="num-col">08</td><td><strong>Full count</strong></td><td><span class="type-tag">Binary</span></td><td>A line with its full share of one symbol: the rest are the other.</td></tr>
+              <tr><td class="num-col">09</td><td><strong>Only option</strong></td><td><span class="type-tag">Sudoku</span></td><td>A cell that sees every digit but one.</td></tr>
+              <tr><td class="num-col">10</td><td><strong>Look-ahead</strong></td><td><span class="type-tag">Binary</span></td><td>Try a symbol here and the line can't be finished.</td></tr>
+              <tr><td class="num-col">11</td><td><strong>Fit around marks</strong></td><td><span class="type-tag">Nonogram</span></td><td>Marks already in a line shrink where its blocks can go.</td></tr>
+              <tr><td class="num-col">12</td><td><strong>Pointing pair</strong></td><td><span class="type-tag">Sudoku</span></td><td>A digit locked to one line inside a box clears that line elsewhere.</td></tr>
+              <tr><td class="num-col">13</td><td><strong>Box-line claim</strong></td><td><span class="type-tag">Sudoku</span></td><td>A digit locked to one box inside a line clears that box elsewhere.</td></tr>
+              <tr><td class="num-col">14</td><td><strong>Naked pair</strong></td><td><span class="type-tag">Sudoku</span></td><td>Two cells sharing the same two options use up both digits.</td></tr>
+              <tr><td class="num-col">15</td><td><strong>Hidden pair</strong></td><td><span class="type-tag">Sudoku</span></td><td>Two digits that fit only the same two cells own those cells.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="craft" class="section">
+      <div class="wrap two-col">
+        <div class="col-rule">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Stamps &amp; sharing</p>
+          <h2>23 stamps earned from your own play.</h2>
+          <p>Everything is counted on your device with no account or server. Five milestone stamps open a full-size stamp sheet; every stamp can be included on your spoiler-free result picture.</p>
+          <div class="kv-list">
+            <div class="kv-row"><span class="kv-key">Today</span><span class="kv-val">7 stamps (streaks up to 100 days, Trap reader)</span></div>
+            <div class="kv-row"><span class="kv-key">Journey</span><span class="kv-val">5 stamps (each grid route &amp; all 15 learned)</span></div>
+            <div class="kv-row"><span class="kv-key">Flow</span><span class="kv-val">4 stamps (levels 2 &amp; 3, 10 in a row, 100 solved)</span></div>
+            <div class="kv-row"><span class="kv-key">Focus</span><span class="kv-val">3 stamps (first puzzle, Hard all three, 25 finished)</span></div>
+            <div class="kv-row"><span class="kv-key">Hidden</span><span class="kv-val">4 surprise stamps revealed once earned</span></div>
+          </div>
+        </div>
+
+        <div class="col-rule">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Board themes</p>
+          <h2>Five board papers. Nothing locked behind paywalls.</h2>
+          <p>Only the puzzle board shifts paper and ink; the app chrome stays clean around it. Ink is always free. Watch an optional short video in Settings to use another paper until midnight, or unlock it permanently after three days.</p>
+          <div class="kv-list">
+            <div class="kv-row"><span class="kv-key">Ink</span><span class="kv-val">The standard board (always free)</span></div>
+            <div class="kv-row"><span class="kv-key">Newsprint</span><span class="kv-val">Warm paper, like a puzzle page</span></div>
+            <div class="kv-row"><span class="kv-key">Graph pad</span><span class="kv-val">Green squared paper</span></div>
+            <div class="kv-row"><span class="kv-key">Blueprint</span><span class="kv-val">White lines on drafting blue</span></div>
+            <div class="kv-row"><span class="kv-key">Night dial</span><span class="kv-val">Glowing digits on black</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy-summary" class="section">
+      <div class="wrap two-col">
+        <div class="col-rule">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Ads &amp; privacy</p>
+          <h2>Clear boundaries on ads and data.</h2>
+          <p>Minute Logic is free and shows ads via Google AdMob only in Flow and Focus, plus optional rewarded videos for board themes. Daily Minute, the Daily Trap, Yesterday's minute and Journey never show ads.</p>
+          <p style="margin-top:16px">
+            <a class="inline-link" href="privacy.html">Read the full Privacy Policy</a>
+          </p>
+        </div>
+
+        <div class="col-rule">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>At a glance</p>
+          <div class="kv-list" style="margin-top:0; border-top:0">
+            <div class="kv-row"><span class="kv-key">Account or sign-up</span><span class="kv-val">None</span></div>
+            <div class="kv-row"><span class="kv-key">Progress &amp; stamps</span><span class="kv-val">Stored locally on device</span></div>
+            <div class="kv-row"><span class="kv-key">Ad-free modes</span><span class="kv-val">Today, Daily Trap, Yesterday, Journey</span></div>
+            <div class="kv-row"><span class="kv-key">Ad-supported modes</span><span class="kv-val">Flow, Focus, optional theme videos</span></div>
+            <div class="kv-row"><span class="kv-key">Consent controls</span><span class="kv-val">iOS ATT &amp; UMP privacy choices in Settings</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>FAQ</p>
+            <h2>Common questions, answered directly.</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What puzzle types are inside Minute Logic?</summary>
+            <div class="faq-answer">Minute Logic includes three grid types: Sudoku (digits 1–6 or 1–9), Binary (also called Takuzu or Binairo, using filled discs ● and outlined rings ○), and Nonogram (also called Picross or Griddlers).</div>
+          </details>
+          <details class="faq-item">
+            <summary>What is the Daily Trap?</summary>
+            <div class="faq-answer">After the three daily moves, the Daily Trap places one candidate digit on a Sudoku board that breaks no immediate rule, yet cannot be right. You follow the chain of forced moves it creates until a cell has no valid digit left.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Does Minute Logic work offline?</summary>
+            <div class="faq-answer">Yes. Daily Minute puzzles, Yesterday's minute, Journey, Flow and Focus are bundled on your device and work without an internet connection. Connectivity is only used to load ads in Flow and Focus, optional theme videos, and periodic remote ad settings.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Where do ads appear, and where are there no ads?</summary>
+            <div class="faq-answer">Today (the Daily Minute, the Daily Trap and Yesterday's minute) and Journey never show ads. Ads appear in Flow and Focus, and an optional video ad plays only when you choose to unlock a board theme for the day in Settings.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need an account?</summary>
+            <div class="faq-answer">No. Minute Logic does not ask for your name, email address or phone number. Your solved boards, technique mastery, streaks, stamps and settings stay on your device.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How do board themes work?</summary>
+            <div class="faq-answer">Ink is always free. In Settings › Board theme, you can watch a short video to use Newsprint, Graph pad, Blueprint or Night dial until midnight. Watch on three different days to keep that theme permanently.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Does sharing my Daily Minute result spoil the puzzle?</summary>
+            <div class="faq-answer">No. "Share result" builds a clean 1080×1080 square or 1080×1920 story image matching your light or dark theme, showing your moves, accuracy and optional stamp earned that day — never the puzzle board itself.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I delete my data or change ad privacy choices?</summary>
+            <div class="faq-answer">Uninstalling the app deletes all local game data from your device (if Android device backup is on, Google manages backups in your Google account settings). In regions where consent applies (such as the EEA, the UK and Switzerland), open Settings › Ad privacy choices inside the app at any time.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <strong>Minute Logic: Sudoku Coach</strong>
+          <div>Published by Kaira Labs · Package <code>com.kairalabs.minutelogic</code></div>
+        </div>
+        <div class="footer-links">
+          <a href="./">Overview</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="support.html">Support</a>
+          <a href="llms.txt">llms.txt</a>
+          <a href="llms-full.txt">llms-full.txt</a>
+          <a href="sitemap.xml">sitemap.xml</a>
+          <a href="mailto:korkmazfatih.dev@gmail.com">korkmazfatih.dev@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Kaira Labs. All rights reserved.</span>
+        <span>English · Designed for iOS and Android</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
